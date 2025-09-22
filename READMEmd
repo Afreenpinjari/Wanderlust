@@ -1,0 +1,17 @@
+# Wanderlust
+
+Wanderlust is a full-stack travel web application that allows users to explore destinations, create listings, and manage bookings seamlessly.
+
+## Features
+- **User Authentication:** Signup/Login with secure JWT-based authentication  
+- **Create New Listings:** Add new travel destinations or experiences  
+- **Edit/Delete Listings:** Users can manage their own listings  
+- **Reviews:** Leave reviews for destinations with ratings and comments  
+- **Responsive Design:** Works smoothly on desktop, tablet, and mobile  
+
+## Technologies Used
+- **Frontend:** Boorstrap,css
+- **Backend:** Node.js, Express.js  
+- **Database:** MongoDB  
+- **Other Tools:** JWT for authentication, Axios for API requests, Cloudinary for image uploads  
+
